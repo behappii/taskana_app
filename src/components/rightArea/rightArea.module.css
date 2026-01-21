@@ -1,0 +1,11 @@
+.rightarea {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    background-color: var(--neutral-light-300);
+    width: 400px;
+    overflow: auto;
+    text-align: center;
+}

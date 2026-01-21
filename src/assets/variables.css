@@ -1,0 +1,30 @@
+:root {
+    /* neutral */
+    --neutral-light-0: #ffffff;
+    --neutral-light-100: #fbfbfb;
+    --neutral-light-200: #f3f3f3;
+    --neutral-light-300: #ececec;
+    --neutral-light-400: #bfbfbf;
+    --neutral-light-500: #8c8c8c;
+    --neutral-light-600: #6c6c6c;
+    --neutral-light-700: #393939;
+    --neutral-light-800: #1c1c1c;
+    --neutral-light-900: #141414;
+
+    /* primary */
+    --primary-0: #fff4f4;
+    --primary-100: #ffcece;
+    --primary-200: #fca9a9;
+    --primary-300: #f25959;
+    --primary-400: #d51010;
+    --primary-500: #a60c0c;
+    --primary-600: #760909;
+    --primary-400-500: linear-gradient(90deg, #d51010 0%, #a60c0c 100%);
+
+    /* base */
+    --base-black: #000000;
+
+    /* shadows */
+    --light-base-default: 2px 2px 4px rgba(0, 0, 0, 0.2);
+    --light-sm-default: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}

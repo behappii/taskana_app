@@ -1,0 +1,91 @@
+@font-face {
+    font-family: 'Source Sans 3';
+    src: url('./fonts/SourceSans3-Regular.woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Source Sans 3';
+    src: url('./fonts/SourceSans3-Bold.woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Source Sans 3';
+    src: url('./fonts/SourceSans3-SemiBold.woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    font-family: 'Source Sans 3';
+    color: var(--neutral-light-800);
+}
+
+body {
+    margin: 0 0;
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 40px;
+}
+
+h3 {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 32px;
+}
+
+.body-lg-semibold {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 24px;
+}
+
+.body-lg-regular {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24px;
+}
+
+.body-md-bold {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+}
+
+.body-md-semibold {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+}
+
+.body-md-regular {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+}
+
+.body-sm-semibold {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+}
+
+.body-sm-regular {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+}
